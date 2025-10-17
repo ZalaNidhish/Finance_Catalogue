@@ -7,7 +7,7 @@ import Hero from "./Hero.jsx";
 import OurFeatures from "./OurFeatures.jsx";
 import OurBrands from "./OurBrands.jsx";
 import WhatPeapleSay from "./WhatPeapleSay.jsx";
-import ContactUs from "./contactUs.jsx";
+import ContactUs from "./ContactUs.jsx";
 import Footer from "./Footer.jsx";
 import FlashCard from "./FlashCard.jsx";
 import { useGSAP } from "@gsap/react";
