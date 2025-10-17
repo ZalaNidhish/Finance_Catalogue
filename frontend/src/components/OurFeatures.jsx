@@ -12,13 +12,13 @@ const OurFeatures = () => {
       <div className="w-full flex items-center justify-center flex-col px-10 text-neutral-600">
 
         <div className="w-full border-t-2 border-neutral-400 cursor-pointer py-8 hover:text-indigo-400 transition-all duration-300">
-          <FlipLink href="https://x.com/guri_who">EMI&nbsp;CALCULATOR</FlipLink>
+          <FlipLink href="/">EMI&nbsp;CALCULATOR</FlipLink>
         </div>
         <div className="w-full border-t-2 border-neutral-400 cursor-pointer py-8 hover:text-indigo-400 transition-all duration-300">
-          <FlipLink href="https://x.com/guri_who">EASY&nbsp;APPROVALS</FlipLink>
+          <FlipLink href="/">EASY&nbsp;APPROVALS</FlipLink>
         </div>
         <div className="w-full border-t-2 border-neutral-400 cursor-pointer py-8 hover:text-indigo-400 transition-all duration-300 border-b-2">
-          <FlipLink href="https://x.com/guri_who">LOW&nbsp;INTERESTS</FlipLink>  
+          <FlipLink href="/">LOW&nbsp;INTERESTS</FlipLink>  
         </div>
       </div>
     </div>
