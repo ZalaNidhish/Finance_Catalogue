@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import 'locomotive-scroll/dist/locomotive-scroll.css';
+
+@custom-variant dark (&:is(.dark *));
+
+
+*::selection{
+    background-color: #7c86ff;
+    color: white;
+}
+
+.stroketext{
+    color:transparent;
+    -webkit-text-stroke:1.5px #7c86ff;
+    /* color: #7c87ff73; */
+}
+
+.ball{
+    top: 0vh;
+    left: 0vw;
+    z-index:999;
+}
